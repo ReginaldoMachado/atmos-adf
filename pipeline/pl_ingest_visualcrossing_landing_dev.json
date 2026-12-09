@@ -48,7 +48,8 @@
 							"date": {
 								"value": "@pipeline().parameters.date",
 								"type": "Expression"
-							}
+							},
+							"apiKey": "QL54CXLDH22VFCD8J5DQVSVTY"
 						}
 					}
 				],
